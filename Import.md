@@ -5,6 +5,7 @@
 ![1-1](https://raw.githubusercontent.com/DawningW/Random/master/doc/1-1.png)
 2. 复制所有的学生并粘贴到新建的空白工作簿中,然后在粘贴选项中选择转置
 ![1-2](https://raw.githubusercontent.com/DawningW/Random/master/doc/1-2.png)
+> 也可参考该教程:[怎样将excel表格的行和列互相调换呢？](https://jingyan.baidu.com/article/48a42057c98ddca92425049f.html)
 3. 此时工作簿看起来应该如同下图,确保所有的学生姓名都在第一行上
 (以后可能会推出分组系统,可能会导致此条教程改变)
 ![1-3](https://raw.githubusercontent.com/DawningW/Random/master/doc/1-3.png)
