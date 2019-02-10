@@ -28,5 +28,6 @@
 ![1-8](https://raw.githubusercontent.com/DawningW/Random/master/doc/1-8.png)
 9. 如果一切顺利,文件路径应该自动被输入到输入框中,只需点击确定,如果输入框里没有任何字符,说明本应用不支持此文件管理器,请使用其他文件管理器(推荐ES文件浏览器)
 ![1-9](https://raw.githubusercontent.com/DawningW/Random/master/doc/1-9.png)
-10. 成功导入,开始叫号吧(如果导入后仍然一片空白,这可能是一个bug,退出重进即可)
+10. 成功导入,开始叫号吧
+*~~(如果导入后仍然一片空白,这可能是一个bug,退出重进即可)~~(该Bug已在1.6版本中被修复)*
 ![1-10](https://raw.githubusercontent.com/DawningW/Random/master/doc/1-10.png)
