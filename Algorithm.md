@@ -20,7 +20,7 @@ function generate(list, range, result)
 ```
 2. 下面随便写了一小段用于测试(见下图)
 ![2-2](https://raw.githubusercontent.com/DawningW/Random/master/doc/2-2.png)
-3. 应用内的文本框没有高亮,语法检查,甚至连换行都不支持,如果你需要这些功能,可以使用其他文本编辑器编辑`BaiduTTS/random.js`(我懒得换默认文件夹的名字了),并重新启动应用(见下图,这里使用的是ES文件浏览器自带的文本编辑器,但是推荐使用QuickEdit)
+3. 在1.7版本中加入了代码高亮,但支持不是很好,且仍不支持换行和语法检查,如果你需要这些功能,可以使用其他文本编辑器编辑`Random/random.js`(默认文件夹的名字已在1.7版本中更换),并重新启动应用(见下图,这里使用的是ES文件浏览器自带的文本编辑器,但是推荐使用QuickEdit)
 ![2-3](https://raw.githubusercontent.com/DawningW/Random/master/doc/2-3.png)
 4. 可以测试一下你的代码了,如果闪退,请检查你的代码
 
